@@ -1,0 +1,494 @@
+PODS:
+  - AgoraRtcEngine_iOS (3.6.2):
+    - AgoraRtcEngine_iOS/AINS (= 3.6.2)
+    - AgoraRtcEngine_iOS/AV1Dec (= 3.6.2)
+    - AgoraRtcEngine_iOS/ContentInspect (= 3.6.2)
+    - AgoraRtcEngine_iOS/FullAudioFormat (= 3.6.2)
+    - AgoraRtcEngine_iOS/JND (= 3.6.2)
+    - AgoraRtcEngine_iOS/ReplayKit (= 3.6.2)
+    - AgoraRtcEngine_iOS/ROIEnc (= 3.6.2)
+    - AgoraRtcEngine_iOS/RtcBasic (= 3.6.2)
+    - AgoraRtcEngine_iOS/SuperResolution (= 3.6.2)
+    - AgoraRtcEngine_iOS/VideoPreprocess (= 3.6.2)
+    - AgoraRtcEngine_iOS/VirtualBackground (= 3.6.2)
+  - AgoraRtcEngine_iOS/AINS (3.6.2)
+  - AgoraRtcEngine_iOS/AV1Dec (3.6.2)
+  - AgoraRtcEngine_iOS/ContentInspect (3.6.2)
+  - AgoraRtcEngine_iOS/FullAudioFormat (3.6.2)
+  - AgoraRtcEngine_iOS/JND (3.6.2)
+  - AgoraRtcEngine_iOS/ReplayKit (3.6.2)
+  - AgoraRtcEngine_iOS/ROIEnc (3.6.2)
+  - AgoraRtcEngine_iOS/RtcBasic (3.6.2)
+  - AgoraRtcEngine_iOS/SuperResolution (3.6.2)
+  - AgoraRtcEngine_iOS/VideoPreprocess (3.6.2)
+  - AgoraRtcEngine_iOS/VirtualBackground (3.6.2)
+  - ALCameraViewController (3.1)
+  - AlertBar (0.5.0)
+  - BadgeSwift (8.0.0)
+  - BottomPopup (0.7.0)
+  - BubbleTransition (4.0.0)
+  - CircleProgressButton (0.5.1)
+  - CircleProgressView (1.2.0)
+  - ContextMenu (0.4.0)
+  - DateTimePicker (2.5.3)
+  - Firebase/Auth (10.29.0):
+    - Firebase/CoreOnly
+    - FirebaseAuth (~> 10.29.0)
+  - Firebase/CoreOnly (10.29.0):
+    - FirebaseCore (= 10.29.0)
+  - FirebaseAppCheckInterop (10.29.0)
+  - FirebaseAuth (10.29.0):
+    - FirebaseAppCheckInterop (~> 10.17)
+    - FirebaseCore (~> 10.0)
+    - GoogleUtilities/AppDelegateSwizzler (~> 7.8)
+    - GoogleUtilities/Environment (~> 7.8)
+    - GTMSessionFetcher/Core (< 4.0, >= 2.1)
+    - RecaptchaInterop (~> 100.0)
+  - FirebaseAuthInterop (10.29.0)
+  - FirebaseCore (10.29.0):
+    - FirebaseCoreInternal (~> 10.0)
+    - GoogleUtilities/Environment (~> 7.12)
+    - GoogleUtilities/Logger (~> 7.12)
+  - FirebaseCoreExtension (10.29.0):
+    - FirebaseCore (~> 10.0)
+  - FirebaseCoreInternal (10.29.0):
+    - "GoogleUtilities/NSData+zlib (~> 7.8)"
+  - FirebaseDatabase (10.29.0):
+    - FirebaseAppCheckInterop (~> 10.17)
+    - FirebaseCore (~> 10.0)
+    - FirebaseSharedSwift (~> 10.0)
+    - GoogleUtilities/UserDefaults (~> 7.13)
+    - leveldb-library (~> 1.22)
+  - FirebaseFunctions (10.29.0):
+    - FirebaseAppCheckInterop (~> 10.10)
+    - FirebaseAuthInterop (~> 10.25)
+    - FirebaseCore (~> 10.0)
+    - FirebaseCoreExtension (~> 10.0)
+    - FirebaseMessagingInterop (~> 10.0)
+    - FirebaseSharedSwift (~> 10.0)
+    - GTMSessionFetcher/Core (< 4.0, >= 2.1)
+  - FirebaseInstallations (10.29.0):
+    - FirebaseCore (~> 10.0)
+    - GoogleUtilities/Environment (~> 7.8)
+    - GoogleUtilities/UserDefaults (~> 7.8)
+    - PromisesObjC (~> 2.1)
+  - FirebaseMessaging (10.29.0):
+    - FirebaseCore (~> 10.0)
+    - FirebaseInstallations (~> 10.0)
+    - GoogleDataTransport (~> 9.3)
+    - GoogleUtilities/AppDelegateSwizzler (~> 7.8)
+    - GoogleUtilities/Environment (~> 7.8)
+    - GoogleUtilities/Reachability (~> 7.8)
+    - GoogleUtilities/UserDefaults (~> 7.8)
+    - nanopb (< 2.30911.0, >= 2.30908.0)
+  - FirebaseMessagingInterop (10.29.0)
+  - FirebaseSharedSwift (10.29.0)
+  - FirebaseStorage (10.29.0):
+    - FirebaseAppCheckInterop (~> 10.0)
+    - FirebaseAuthInterop (~> 10.25)
+    - FirebaseCore (~> 10.0)
+    - FirebaseCoreExtension (~> 10.0)
+    - GoogleUtilities/Environment (~> 7.12)
+    - GTMSessionFetcher/Core (< 4.0, >= 2.1)
+  - FirebaseUI/Auth (9.0.0):
+    - Firebase/Auth
+    - GoogleUtilities/UserDefaults
+  - FirebaseUI/Phone (9.0.0):
+    - FirebaseUI/Auth
+  - Google-Mobile-Ads-SDK (10.14.0):
+    - GoogleAppMeasurement (< 11.0, >= 7.0)
+    - GoogleUserMessagingPlatform (>= 1.1)
+  - GoogleAppMeasurement (10.29.0):
+    - GoogleAppMeasurement/AdIdSupport (= 10.29.0)
+    - GoogleUtilities/AppDelegateSwizzler (~> 7.11)
+    - GoogleUtilities/MethodSwizzler (~> 7.11)
+    - GoogleUtilities/Network (~> 7.11)
+    - "GoogleUtilities/NSData+zlib (~> 7.11)"
+    - nanopb (< 2.30911.0, >= 2.30908.0)
+  - GoogleAppMeasurement/AdIdSupport (10.29.0):
+    - GoogleAppMeasurement/WithoutAdIdSupport (= 10.29.0)
+    - GoogleUtilities/AppDelegateSwizzler (~> 7.11)
+    - GoogleUtilities/MethodSwizzler (~> 7.11)
+    - GoogleUtilities/Network (~> 7.11)
+    - "GoogleUtilities/NSData+zlib (~> 7.11)"
+    - nanopb (< 2.30911.0, >= 2.30908.0)
+  - GoogleAppMeasurement/WithoutAdIdSupport (10.29.0):
+    - GoogleUtilities/AppDelegateSwizzler (~> 7.11)
+    - GoogleUtilities/MethodSwizzler (~> 7.11)
+    - GoogleUtilities/Network (~> 7.11)
+    - "GoogleUtilities/NSData+zlib (~> 7.11)"
+    - nanopb (< 2.30911.0, >= 2.30908.0)
+  - GoogleDataTransport (9.4.1):
+    - GoogleUtilities/Environment (~> 7.7)
+    - nanopb (< 2.30911.0, >= 2.30908.0)
+    - PromisesObjC (< 3.0, >= 1.2)
+  - GoogleUserMessagingPlatform (2.1.0)
+  - GoogleUtilities (7.13.3):
+    - GoogleUtilities/AppDelegateSwizzler (= 7.13.3)
+    - GoogleUtilities/Environment (= 7.13.3)
+    - GoogleUtilities/ISASwizzler (= 7.13.3)
+    - GoogleUtilities/Logger (= 7.13.3)
+    - GoogleUtilities/MethodSwizzler (= 7.13.3)
+    - GoogleUtilities/Network (= 7.13.3)
+    - "GoogleUtilities/NSData+zlib (= 7.13.3)"
+    - GoogleUtilities/Privacy (= 7.13.3)
+    - GoogleUtilities/Reachability (= 7.13.3)
+    - GoogleUtilities/SwizzlerTestHelpers (= 7.13.3)
+    - GoogleUtilities/UserDefaults (= 7.13.3)
+  - GoogleUtilities/AppDelegateSwizzler (7.13.3):
+    - GoogleUtilities/Environment
+    - GoogleUtilities/Logger
+    - GoogleUtilities/Network
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/Environment (7.13.3):
+    - GoogleUtilities/Privacy
+    - PromisesObjC (< 3.0, >= 1.2)
+  - GoogleUtilities/ISASwizzler (7.13.3):
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/Logger (7.13.3):
+    - GoogleUtilities/Environment
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/MethodSwizzler (7.13.3):
+    - GoogleUtilities/Logger
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/Network (7.13.3):
+    - GoogleUtilities/Logger
+    - "GoogleUtilities/NSData+zlib"
+    - GoogleUtilities/Privacy
+    - GoogleUtilities/Reachability
+  - "GoogleUtilities/NSData+zlib (7.13.3)":
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/Privacy (7.13.3)
+  - GoogleUtilities/Reachability (7.13.3):
+    - GoogleUtilities/Logger
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/SwizzlerTestHelpers (7.13.3):
+    - GoogleUtilities/MethodSwizzler
+  - GoogleUtilities/UserDefaults (7.13.3):
+    - GoogleUtilities/Logger
+    - GoogleUtilities/Privacy
+  - GrowingTextView (0.7.2)
+  - GTMSessionFetcher/Core (3.5.0)
+  - Hero (1.6.3)
+  - ImageScrollView (1.9.3)
+  - iOSPhotoEditor (1.0.0)
+  - IQKeyboardManagerSwift (6.5.16)
+  - iRecordView (0.1.4)
+  - JFContactsPicker (2.0.0)
+  - KBStickerView (0.1.2)
+  - Kingfisher (7.12.0)
+  - LBTATools (1.0.12)
+  - leveldb-library (1.22.5)
+  - libPhoneNumber-iOS (0.9.15)
+  - LocationPicker (1.4.2)
+  - MarqueeLabel (4.5.0)
+  - nanopb (2.30910.0):
+    - nanopb/decode (= 2.30910.0)
+    - nanopb/encode (= 2.30910.0)
+  - nanopb/decode (2.30910.0)
+  - nanopb/encode (2.30910.0)
+  - NotificationBannerSwift (4.0.0):
+    - MarqueeLabel (~> 4.5.0)
+    - SnapKit (~> 5.7.1)
+  - NotificationView (0.2.5)
+  - Permission/Camera (3.1.2):
+    - Permission/Core
+  - Permission/Contacts (3.1.2):
+    - Permission/Core
+  - Permission/Core (3.1.2)
+  - Permission/MediaLibrary (3.1.2):
+    - Permission/Core
+  - Permission/Microphone (3.1.2):
+    - Permission/Core
+  - Permission/Notifications (3.1.2):
+    - Permission/Core
+  - Permission/Photos (3.1.2):
+    - Permission/Core
+  - PromisesObjC (2.4.0)
+  - Protobuf (3.29.4)
+  - Realm (10.49.2):
+    - Realm/Headers (= 10.49.2)
+  - Realm/Headers (10.49.2)
+  - RealmSwift (10.49.2):
+    - Realm (= 10.49.2)
+  - RecaptchaInterop (100.0.0)
+  - RNCryptor (5.1.0)
+  - RxCocoa (6.9.0):
+    - RxRelay (= 6.9.0)
+    - RxSwift (= 6.9.0)
+  - RxOptional (5.0.6):
+    - RxCocoa (~> 6.0)
+    - RxSwift (~> 6.0)
+  - RxRelay (6.9.0):
+    - RxSwift (= 6.9.0)
+  - RxSwift (6.9.0)
+  - SnapKit (5.7.1)
+  - SwiftEventBus (5.0.0)
+  - SwiftyCam (4.0.0)
+  - TTCardView (0.1.1)
+  - UIColor_Hex_Swift (5.1.7)
+  - "UITextView+Placeholder (1.4.0)"
+  - VirgilCrypto (7.0.1):
+    - VirgilCryptoFoundation (= 0.17.1)
+  - VirgilCryptoFoundation (0.17.1):
+    - VSCCrypto/Common (= 0.17.1)
+    - VSCCrypto/Foundation (= 0.17.1)
+  - VirgilCryptoPythia (0.17.1):
+    - VirgilCryptoFoundation (= 0.17.1)
+    - VSCCrypto/Common (= 0.17.1)
+    - VSCCrypto/Foundation (= 0.17.1)
+    - VSCCrypto/Pythia (= 0.17.1)
+  - VirgilCryptoRatchet (0.17.1):
+    - VirgilCryptoFoundation (= 0.17.1)
+    - VSCCrypto/Common (= 0.17.1)
+    - VSCCrypto/Foundation (= 0.17.1)
+    - VSCCrypto/Ratchet (= 0.17.1)
+  - VirgilE3Kit (4.0.1):
+    - VirgilSDKPythia (= 0.12.1)
+    - VirgilSDKRatchet (= 0.10.1)
+  - VirgilSDK (9.0.1):
+    - VirgilCrypto (= 7.0.1)
+  - VirgilSDKPythia (0.12.1):
+    - VirgilCryptoPythia (= 0.17.1)
+    - VirgilSDK (= 9.0.1)
+  - VirgilSDKRatchet (0.10.1):
+    - VirgilCryptoRatchet (= 0.17.1)
+    - VirgilSDK (= 9.0.1)
+  - VSCCrypto/Common (0.17.1)
+  - VSCCrypto/Foundation (0.17.1)
+  - VSCCrypto/Pythia (0.17.1)
+  - VSCCrypto/Ratchet (0.17.1)
+  - WXImageCompress (0.1.3)
+  - ZIPFoundation (0.9.11)
+
+DEPENDENCIES:
+  - AgoraRtcEngine_iOS (= 3.6.2)
+  - ALCameraViewController
+  - AlertBar
+  - BadgeSwift
+  - BottomPopup
+  - BubbleTransition
+  - CircleProgressButton
+  - CircleProgressView
+  - ContextMenu
+  - DateTimePicker
+  - FirebaseAuth (= 10.29.0)
+  - FirebaseCore (= 10.29.0)
+  - FirebaseDatabase (= 10.29.0)
+  - FirebaseFunctions (= 10.29.0)
+  - FirebaseMessaging (= 10.29.0)
+  - FirebaseStorage (= 10.29.0)
+  - FirebaseUI/Phone (= 9.0.0)
+  - Google-Mobile-Ads-SDK
+  - GoogleUtilities
+  - GrowingTextView
+  - Hero
+  - ImageScrollView
+  - iOSPhotoEditor
+  - IQKeyboardManagerSwift
+  - iRecordView
+  - JFContactsPicker (from `https://github.com/3llomi/JFContactsPicker`)
+  - KBStickerView
+  - Kingfisher (= 7.12.0)
+  - LBTATools
+  - libPhoneNumber-iOS
+  - LocationPicker (from `https://github.com/3llomi/LocationPicker`)
+  - NotificationBannerSwift (from `https://github.com/Daltron/NotificationBanner.git`)
+  - NotificationView
+  - Permission/Camera
+  - Permission/Contacts
+  - Permission/MediaLibrary
+  - Permission/Microphone
+  - Permission/Notifications
+  - Permission/Photos
+  - Protobuf (= 3.29.4)
+  - RealmSwift
+  - RNCryptor
+  - RxCocoa (= 6.9.0)
+  - RxOptional (= 5.0.6)
+  - RxSwift (= 6.9.0)
+  - SwiftEventBus
+  - SwiftyCam
+  - TTCardView
+  - UIColor_Hex_Swift
+  - "UITextView+Placeholder"
+  - VirgilE3Kit (= 4.0.1)
+  - WXImageCompress
+  - ZIPFoundation
+
+SPEC REPOS:
+  trunk:
+    - AgoraRtcEngine_iOS
+    - ALCameraViewController
+    - AlertBar
+    - BadgeSwift
+    - BottomPopup
+    - BubbleTransition
+    - CircleProgressButton
+    - CircleProgressView
+    - ContextMenu
+    - DateTimePicker
+    - Firebase
+    - FirebaseAppCheckInterop
+    - FirebaseAuth
+    - FirebaseAuthInterop
+    - FirebaseCore
+    - FirebaseCoreExtension
+    - FirebaseCoreInternal
+    - FirebaseDatabase
+    - FirebaseFunctions
+    - FirebaseInstallations
+    - FirebaseMessaging
+    - FirebaseMessagingInterop
+    - FirebaseSharedSwift
+    - FirebaseStorage
+    - FirebaseUI
+    - Google-Mobile-Ads-SDK
+    - GoogleAppMeasurement
+    - GoogleDataTransport
+    - GoogleUserMessagingPlatform
+    - GoogleUtilities
+    - GrowingTextView
+    - GTMSessionFetcher
+    - Hero
+    - ImageScrollView
+    - iOSPhotoEditor
+    - IQKeyboardManagerSwift
+    - iRecordView
+    - KBStickerView
+    - Kingfisher
+    - LBTATools
+    - leveldb-library
+    - libPhoneNumber-iOS
+    - MarqueeLabel
+    - nanopb
+    - NotificationView
+    - Permission
+    - PromisesObjC
+    - Protobuf
+    - Realm
+    - RealmSwift
+    - RecaptchaInterop
+    - RNCryptor
+    - RxCocoa
+    - RxOptional
+    - RxRelay
+    - RxSwift
+    - SnapKit
+    - SwiftEventBus
+    - SwiftyCam
+    - TTCardView
+    - UIColor_Hex_Swift
+    - "UITextView+Placeholder"
+    - VirgilCrypto
+    - VirgilCryptoFoundation
+    - VirgilCryptoPythia
+    - VirgilCryptoRatchet
+    - VirgilE3Kit
+    - VirgilSDK
+    - VirgilSDKPythia
+    - VirgilSDKRatchet
+    - VSCCrypto
+    - WXImageCompress
+    - ZIPFoundation
+
+EXTERNAL SOURCES:
+  JFContactsPicker:
+    :git: https://github.com/3llomi/JFContactsPicker
+  LocationPicker:
+    :git: https://github.com/3llomi/LocationPicker
+  NotificationBannerSwift:
+    :git: https://github.com/Daltron/NotificationBanner.git
+
+CHECKOUT OPTIONS:
+  JFContactsPicker:
+    :commit: 14e34a6535268ac754500c746d907cb6bb1cb19e
+    :git: https://github.com/3llomi/JFContactsPicker
+  LocationPicker:
+    :commit: 936d0af2bee4377a84e15314b91b4563d280a073
+    :git: https://github.com/3llomi/LocationPicker
+  NotificationBannerSwift:
+    :commit: 9550d28f111652614e3957e754cde0d7b349bc43
+    :git: https://github.com/Daltron/NotificationBanner.git
+
+SPEC CHECKSUMS:
+  AgoraRtcEngine_iOS: 5bf5d2bb6669a6f3606716a02f3fb3ac58708f25
+  ALCameraViewController: 144dea45fd749a623aafd8cb7b10cea88499fcc3
+  AlertBar: 5134161e088a7be32b76d5daddcc7326744015cf
+  BadgeSwift: a81547ffde1f462bb5fc02e3fa3fdcbc1b888354
+  BottomPopup: fe3e284628532f99093ae68c592c6b9d392c972d
+  BubbleTransition: 9d96f31375e0db46684e2060d3a601fa47d9f9c1
+  CircleProgressButton: 43585e5a2b1c96622f854d504bb5fe7a2ea0851f
+  CircleProgressView: 6b5b091d59dc5e5d2fda84e637a40498cdc39937
+  ContextMenu: f835e09a93f1c28c631b76ee94396d9570397fd1
+  DateTimePicker: 52701ddf656a50856d3510955933f767cd2c947c
+  Firebase: cec914dab6fd7b1bd8ab56ea07ce4e03dd251c2d
+  FirebaseAppCheckInterop: 6a1757cfd4067d8e00fccd14fcc1b8fd78cfac07
+  FirebaseAuth: e2ebfaf9fb4638a1c9a3b0efd17d1b90943987cd
+  FirebaseAuthInterop: 17db81e9b198afb0f95ce48c133825727eed55d3
+  FirebaseCore: 30e9c1cbe3d38f5f5e75f48bfcea87d7c358ec16
+  FirebaseCoreExtension: 705ca5b14bf71d2564a0ddc677df1fc86ffa600f
+  FirebaseCoreInternal: df84dd300b561c27d5571684f389bf60b0a5c934
+  FirebaseDatabase: 1fecbdd38d325c78bd430c06b8e71794ce415dc7
+  FirebaseFunctions: 6ccbc8546a950b8e4dac3d3d8c8f66e23ab647a2
+  FirebaseInstallations: 913cf60d0400ebd5d6b63a28b290372ab44590dd
+  FirebaseMessaging: 7b5d8033e183ab59eb5b852a53201559e976d366
+  FirebaseMessagingInterop: afa5a4da1d615d109cf9fcf37479af96f6c3623a
+  FirebaseSharedSwift: 20530f495084b8d840f78a100d8c5ee613375f6e
+  FirebaseStorage: 436c30aa46f2177ba152f268fe4452118b8a4856
+  FirebaseUI: f0677a1cc235f6da602cbd5c9b5fbbd24544a6b3
+  Google-Mobile-Ads-SDK: 8f67a72f88d057335b1ac3f501e2b68ad054116e
+  GoogleAppMeasurement: f9de05ee17401e3355f68e8fc8b5064d429f5918
+  GoogleDataTransport: 6c09b596d841063d76d4288cc2d2f42cc36e1e2a
+  GoogleUserMessagingPlatform: dce302b8f1b84d6e945812ee7a15c3f65a102cbf
+  GoogleUtilities: ea963c370a38a8069cc5f7ba4ca849a60b6d7d15
+  GrowingTextView: 876bf42005b5e4a4fd740597db12caaf41f0fe6c
+  GTMSessionFetcher: 5aea5ba6bd522a239e236100971f10cb71b96ab6
+  Hero: 419d43384355b3168512bd8ac6a33aadd3dc575b
+  ImageScrollView: d3ce8371e0d44299b2b638410db45387e18aa83f
+  iOSPhotoEditor: 2951f35246a31dcb428b6292248a9c065582d03e
+  IQKeyboardManagerSwift: 12d89768845bb77b55cc092ecc2b1f9370f06b76
+  iRecordView: 83aa080ce0c64db443a5f3969e441a7f12f9b8b5
+  JFContactsPicker: 2d2a8aeaf15932bd81a384d4f847c8d13200dfd9
+  KBStickerView: 646f61df7fc14310be28c960da1c06571c2ec63d
+  Kingfisher: 53a10ea35051a436b5fb626ca2dd8f3144d755e9
+  LBTATools: 389a901a01b9a56bea5682c40cd6e23530f40015
+  leveldb-library: e8eadf9008a61f9e1dde3978c086d2b6d9b9dc28
+  libPhoneNumber-iOS: 0a32a9525cf8744fe02c5206eb30d571e38f7d75
+  LocationPicker: 9af49409ec3ca13fdf4bf6b39e1a3c7dec029f4a
+  MarqueeLabel: 4b46d196abd253448e830cbd976f9eacc3af0849
+  nanopb: 438bc412db1928dac798aa6fd75726007be04262
+  NotificationBannerSwift: 2b1ead2d62887dd3be02188e03cc82cf6fc7edf5
+  NotificationView: bcefe832af2bb65700406d0e4cb070cd9f433557
+  Permission: 4821359fb4d4367fb59aa16df38fbba5722ac842
+  PromisesObjC: f5707f49cb48b9636751c5b2e7d227e43fba9f47
+  Protobuf: 2e6de032ba12b9efb390ae550d1a243a5b19ddfc
+  Realm: c1a96376972e5f6c26276a0cd6dee15eeefaf53c
+  RealmSwift: db6ea9e15607653352baa42321bd9586850b7f04
+  RecaptchaInterop: 7d1a4a01a6b2cb1610a47ef3f85f0c411434cb21
+  RNCryptor: a369134686cd2ad391323cc856b62e591193ba79
+  RxCocoa: ac16414696ae706516be3e1ab00fcce5bdc9be8a
+  RxOptional: 337ba615992ffdeffea02d6a5a242358757bbfcd
+  RxRelay: 6b0c930e5cef57d5fe2032571e5e65b78e3cbdb1
+  RxSwift: 31649ace6aceeb422e16ff71c60804f9c3281ed9
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+  SwiftEventBus: b30f617a6aca5a9336464b4d3f5931034762f2d5
+  SwiftyCam: 6e57914771d972fbe508e759dc9d0150a44a93fd
+  TTCardView: 99cebbf2673d8df592f3264a51105b294d31c7ca
+  UIColor_Hex_Swift: 31cd3e47440f07a20d2503a36bb0437a445b3c29
+  "UITextView+Placeholder": d7b0c400921f66523f3a85d74f774512e14f6502
+  VirgilCrypto: 66f971b18ee7f00890ab8e81fd1c9a1852145a73
+  VirgilCryptoFoundation: f6ed7b0447f0eac9f5cd9a8b3b9756691d78c2f8
+  VirgilCryptoPythia: c43c8783089d8c2bbe6708cd97b3c76b2b24b262
+  VirgilCryptoRatchet: dfdb1ef0eb776f9d4055985fd464a05e647b0256
+  VirgilE3Kit: 6959837237efc36979c574df84581b316c2b054a
+  VirgilSDK: dee347464ddce117f1ca0a136be4dfdce9715bfd
+  VirgilSDKPythia: 2146cd02d08150774ae50ff9674a7883769af72b
+  VirgilSDKRatchet: ccc2877fc6ca5f359cddf8c1e55e00e59cc1c2c1
+  VSCCrypto: 52f9ba06701cc19b8285b44659cccb48b6e7ceb0
+  WXImageCompress: 86c7a4d028c7fc9c74181468c318a9ec688fcdac
+  ZIPFoundation: b1f0de4eed33e74a676f76e12559ab6b75990197
+
+PODFILE CHECKSUM: b44a144f3b8fce9070568fc23c1829ff259ca124
+
+COCOAPODS: 1.16.2
